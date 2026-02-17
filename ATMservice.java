@@ -23,7 +23,7 @@ public class ATMservice {
     public void withdraw(double amount) {
         if (amount <= account.getBalance()) {
             account.setBalance(account.getBalance() - amount);
-            System.out.println("Transaction Successfu");
+            System.out.println("Transaction Successful");
         } else {
             System.out.println("Insufficient Balance");
         }
